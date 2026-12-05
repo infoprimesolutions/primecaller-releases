@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/infoprimesolutions/primecaller-releases/releases/download/android-v1.1.1/PrimeCaller-1.1.1.apk",
-  "sha256": "9eca9d1f8cb13e7a14f0bab936fa04817f8f44dabdcd6184d5c3f8f95115addd",
+  "versionCode": 6,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/infoprimesolutions/primecaller-releases/releases/download/android-v1.1.2/PrimeCaller-1.1.2.apk",
+  "sha256": "cf6122c6142f4dbd66935fecd4eeabcb21a0a12517fc1db01f7d93d3550820f6",
   "size": 20870847,
-  "notes": "Atualizacao 1.1.1.\n\n- Fluxo de download e instalacao validado no Android.\n- Correcoes de robustez no atualizador.",
-  "publishedAt": "2026-12-05T19:26:16Z"
+  "notes": "Atualizacao 1.1.2.\n\n- Verificacao manual sempre busca o manifesto mais recente.\n- Download e retomada da instalacao mais robustos.",
+  "publishedAt": "2026-12-05T19:28:39Z"
 }
