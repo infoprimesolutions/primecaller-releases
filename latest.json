@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.2",
-  "apkUrl": "https://github.com/infoprimesolutions/primecaller-releases/releases/download/android-v1.1.2/PrimeCaller-1.1.2.apk",
-  "sha256": "cf6122c6142f4dbd66935fecd4eeabcb21a0a12517fc1db01f7d93d3550820f6",
-  "size": 20870847,
-  "notes": "Atualizacao 1.1.2.\n\n- Verificacao manual sempre busca o manifesto mais recente.\n- Download e retomada da instalacao mais robustos.",
-  "publishedAt": "2026-12-05T19:28:39Z"
+  "versionCode": 7,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/infoprimesolutions/primecaller-releases/releases/download/android-v1.2.0/PrimeCaller-1.2.0.apk",
+  "sha256": "08439a4077e0d2a4f81e3839604abae70dbbabb470eef969f97ec91e4f3d301d",
+  "size": 20872043,
+  "notes": "Registro SIP em segundo plano no Android.\n\n- Recebe chamadas com o app minimizado e com a tela bloqueada.\n- Notificacao permanente discreta, inicio no boot e apos atualizar o app.\n- Opcao para desativar e para isentar a otimizacao de bateria.\n- Toque/vibracao funcionam sem a tela de chamada aberta.",
+  "publishedAt": "2026-12-05T20:38:49Z"
 }
