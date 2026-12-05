@@ -1,0 +1,9 @@
+{
+  "versionCode": 4,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/infoprimesolutions/primecaller-releases/releases/download/android-v1.1.0/PrimeCaller-1.1.0.apk",
+  "sha256": "61844a3eea9a20db25ec68b514892db1b6f593218812783c1e8c669e631a4ece",
+  "size": 20870847,
+  "notes": "Atualizacao automatica no Android.\n\n- Verifica nova versao ao abrir, a cada 24h e manualmente em Ajustes.\n- Download com progresso e instalacao com confirmacao.\n- Verifica SHA-256, pacote, versionCode e assinatura antes de instalar.",
+  "publishedAt": "2026-12-05T19:24:22Z"
+}
